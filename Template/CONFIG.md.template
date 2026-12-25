@@ -1,0 +1,22 @@
+# 记忆配置
+
+- 已安装框架版本 (framework_version)：{{framework_version}}
+
+- 记忆语言 (language)：{{language_label}} ({{language}})
+- 时区 (timezone)：{{timezone}}
+- 项目或领域默认 (default_detail)：{{default_label}} ({{default_detail}})
+- 杂项事件 (misc_detail)：{{misc_label}} ({{misc_detail}})
+- 记录语风 (style)：{{style_label}} ({{style}})
+- 图片记录 (images)：关闭 (off)
+- 截止范围 (cutoff)：上一个完整自然日 (previous_day)
+
+## 领域独立配置
+
+<!-- 每个已确认的例外单列，如 - 生活 (domain_detail)：简洁 (brief) -->
+
+## 单文件大小软限制 (soft_limits)
+
+- L1_Abstract：24 KiB
+- L2_Domains：128 KiB
+- L3_Topics：512 KiB
+- L4_Timeline：2 MiB
