@@ -1,7 +1,6 @@
 # 记忆配置
 
 - 已安装框架版本 (framework_version)：{{framework_version}}
-
 - 记忆语言 (language)：{{language_label}} ({{language}})
 - 时区 (timezone)：{{timezone}}
 - 项目或领域默认 (default_detail)：{{default_label}} ({{default_detail}})

@@ -12,16 +12,19 @@ Pick up yesterday’s work with another assistant. Let it read a page of recent 
 
 # Quick start
 
-Download the framework. Give the following prompts to assistants with access to the relevant files and conversations. Set up once, then record and consolidate on demand or on a schedule.
+Download the framework. Give the following prompts to assistants with access to the relevant files and conversations. Set up once, then record and consolidate on demand or on a schedule. Keep personal data outside the public checkout. Copy framework files and Template/ without .git. Rules and templates are in Simplified Chinese. Ask AI to localize labels while retaining keys, identifiers and links.
 
 | When | Prompt |
 |---|---|
 | First use | Read Initialization in README_EN.md. Show me the options and your recommendations. Wait for confirmation before creating my library. |
+| Add an assistant | Follow [Onboarding](AI_GUIDE.md#接入助手). Check access and register only a new history source. |
 | Starting a conversation | Follow AI_GUIDE.md in my library. Read the overview and retrieve relevant memories as needed. |
 | Next day or every few days, for each assistant | Log your own activity through yesterday. Skip processed dates and report gaps. |
 | After new entries, with one assistant | Merge unprocessed timeline entries and flagged corrections into existing summaries. Update affected layers and report coverage. |
 
 Passages sent to cloud models may leave your device. Files alone cannot collect chats or schedule tasks.
+
+For automatic loading, add this to the assistant’s global instructions where supported (replace the path): **At session start, follow <private library>/AI_GUIDE.md and read the overview. Follow links as needed.** Test each layer, heading extraction and history access separately. Read-only access needs no timeline.
 
 # Memory layers
 
@@ -62,7 +65,7 @@ Follow the arrows from an overview to the evidence behind a decision. The bottom
 | Topics (L3_Topics) | Current conclusions, reasoning and dated milestones, grouped under stable subheadings | Learn when work began, why a plan changed or who contributed |
 | Timeline (L4_Timeline) | Events, results and source links organized by assistant, date and category | Verify a particular day, exchange or test |
 
-**One event can support multiple topics.** Record May 4 once under Life-Cycling. Cycling cites the distance, while Irrigation cites the same entry for the watering can. A milestone is a dated item or subheading within a topic. It needs no extra file or layer.
+**One event can support multiple topics.** Record May 4 once under Life::Cycling. Cycling cites the distance, while Irrigation cites the same entry for the watering can. A milestone is a dated item or subheading within a topic. It needs no extra file or layer.
 
 ## Two ways to record memories
 
@@ -81,7 +84,7 @@ The next day, just ask the assistant to summarize yesterday’s work. It can use
 ```md
 # 2025-05-03
 
-## Game development-Scene layout
+## Game_development::Scene_layout
 
 - To balance the room and the view outside, the assistant suggested fixing exposure and camera position before adjusting fill light. The user reported that exterior detail returned but the area under the desk remained too dark.
 ```
@@ -89,7 +92,7 @@ The next day, just ask the assistant to summarize yesterday’s work. It can use
 During consolidation, the Scene layout topic (L3_Topics) gains a milestone:
 
 ```md
-- 2025-05-03 Exterior detail restored. Check shadows under the desk next. [[L4_Timeline/Assistant B/Assistant B-001#2025-05-03#Game development-Scene layout|Lighting test]]
+- 2025-05-03 Exterior detail restored. Check shadows under the desk next. [[L4_Timeline/Assistant B/Assistant B-001#2025-05-03#Game_development::Scene_layout|Lighting test]]
 ```
 
 A different assistant can pick up the open question and follow the link to distinguish the suggestion from the result you observed.
@@ -102,7 +105,7 @@ Assistant A did not join your ride on May 4. When you get home, you say:
 
 Assistant A uses your account when it records the day.
 
-Here is a simplified Garden-Irrigation note. Each milestone captures only the relevant detail. Follow its link to read the full event.
+Here is a simplified Garden::Irrigation note. Each milestone captures only the relevant detail. Follow its link to read the full event.
 
 ```md
 # Irrigation
@@ -110,15 +113,15 @@ Here is a simplified Garden-Irrigation note. Each milestone captures only the re
 Water seedlings by hand for now.
 
 ## Milestones
-- 2025-05-02 Checked soil moisture. [[L4_Timeline/Assistant A/Assistant A-001#2025-05-02#Garden-Irrigation|Inspection]]
-- 2025-05-04 Bought a watering can. [[L4_Timeline/Assistant A/Assistant A-001#2025-05-04#Life-Cycling|Purchase]]
+- 2025-05-02 Checked soil moisture. [[L4_Timeline/Assistant A/Assistant A-001#2025-05-02#Garden::Irrigation|Inspection]]
+- 2025-05-04 Bought a watering can. [[L4_Timeline/Assistant A/Assistant A-001#2025-05-04#Life::Cycling|Purchase]]
 ```
 
 The second link selects a volume, date and category heading. The text after the pipe is its display label. The target entry reads:
 
 ```md
 # 2025-05-04
-## Life-Cycling
+## Life::Cycling
 - The user cycled 5 km and bought a watering can at the market for the balcony hydrangeas.
 ```
 
@@ -177,6 +180,10 @@ Each note applies only to the adjacent claim. Keep the original attribution when
 ## Reading and recording
 
 Use the [daily guide](AI_GUIDE.md) to narrow by date, topic or assistant. No full scans by default. Each assistant follows the [recording rules](MEMORY_RULES.md) for accessible conversations. Skip empty date headings. Consult coverage to distinguish no activity, activity without qualifying entries, missing sources and unchecked dates.
+
+In Obsidian, `#2025-05-04#Life::Cycling` selects a nested heading. Use `::` only in heading chains within a date. Formal names use underscores for spaces and retain hyphens, e.g. `Game_development::Real-time_rendering`. Follow [naming rules](MEMORY_RULES.md#分类名). Without Obsidian, extract just that section locally. Whole-file readers should use smaller volumes or request an excerpt before loading history.
+
+Use Domain and Topic templates for new notes. Keep one top heading per subtopic, or the topic name if undivided. Adapt secondary headings. The log tracks continuous checks, latest entries and consolidation separately. Leave gaps open. Resume interrupted runs by checking existing edits before advancing progress.
 
 ## Incremental consolidation
 
