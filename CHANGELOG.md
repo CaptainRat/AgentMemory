@@ -2,12 +2,21 @@
 
 ## [Unreleased]
 
+## [0.2.1] - 2026-12-26
+
+### 中文
+修正引用、命名、补录与中断恢复规则。从0.2.0升级无需遍历或重写历史。
+
+### English
+Clarify links, naming, backfills and recovery. No scan or history rewrite from 0.2.0.
+
 ## [0.2.0] - 2026-12-26
 
-- Separate coverage, last entry and consolidation. Add domain and topic templates, assistant onboarding and recovery rules.
-- 迁移前备份。依目录与别名唯一匹配旧分类链，正式名空白改下划线，保留原称。同步路径、L4二级标题及引用，层间用双冒号。歧义或无权修改时保留原文，登记待办。禁止全局替换短横线。
-- Back up first. Map old headings through the catalog, retain aliases and replace spaces in formal names with underscores. Use `::` between levels in timeline headings only. Update affected paths and links together. Defer ambiguous or unauthorized edits. Never replace hyphens globally.
-- 合并配置、目录、总览和日志字段，未核实进度留空。Merge template fields without resetting private data. Leave unknown checkpoints unset. Verify links, counts and settings before changing framework_version.
+### 中文
+区分检查、记录和整合进度，新增领域与事务模板。旧分隔符迁移涉及L1～L4及管理文件，须先获授权并备份。按目录和别名唯一匹配旧分类链，正式名空白改下划线，保留原称。同步路径、时间轴标题及引用，层间改用双冒号。歧义项保留待办，禁止全局替换短横线。合并管理字段，核对引用、条数和配置后更新版本并登记结果。
+
+### English
+Separate checks, entries and consolidation. Add domain and topic templates. Migrating legacy separators requires approval and backup before scanning L1–L4 and management files. Match catalog names and aliases uniquely. Preserve old names as aliases, replace name whitespace with underscores and use :: between timeline levels. Update paths and links together. Defer ambiguous edits. Never replace hyphens globally. Merge settings, verify links and counts, then update the version and log results.
 
 ## [0.1.0] - 2026-12-25
 

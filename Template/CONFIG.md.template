@@ -11,7 +11,7 @@
 
 ## 领域独立配置
 
-<!-- 每个已确认的例外单列，如 - 生活 (domain_detail)：简洁 (brief) -->
+<!-- 按规范化正式名匹配，例外单列，如 - 生活 (domain_detail)：简洁 (brief) -->
 
 ## 单文件大小软限制 (soft_limits)
 

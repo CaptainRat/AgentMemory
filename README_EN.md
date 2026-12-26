@@ -6,7 +6,7 @@
 
 Pick up yesterday’s work with another assistant. Let it read a page of recent activity and follow a link to the decision that matters. A single assistant can use the library. Several can share summaries while keeping separate timelines.
 
-> Selective reading relies on [Obsidian heading and block references](https://obsidian.md/help/links). A reader can follow a project link to one experiment and send only that passage to the model, saving tokens on repeated reads. Use an Obsidian integration or a compatible local tool that resolves links and extracts sections.
+> Selective reading relies on [Obsidian heading and block references](https://obsidian.md/help/links). A reader can follow a project link to one experiment and send only that passage to the model, saving tokens on repeated reads. Use Obsidian Wikilinks or a compatible local reader. Other Markdown anchors may differ.
 >
 > For compact timelines, try `Memory language (language): Simplified Chinese (zh-Hans)` and `Writing style (style): Classical Chinese (classical)`. Shorter phrasing preserves the chosen level of detail. Token savings depend on the model.
 
@@ -92,7 +92,7 @@ The next day, just ask the assistant to summarize yesterday’s work. It can use
 During consolidation, the Scene layout topic (L3_Topics) gains a milestone:
 
 ```md
-- 2025-05-03 Exterior detail restored. Check shadows under the desk next. [[L4_Timeline/Assistant B/Assistant B-001#2025-05-03#Game_development::Scene_layout|Lighting test]]
+- 2025-05-03 Exterior detail restored. Check shadows under the desk next. [[L4_Timeline/Assistant_B/Assistant_B-001#2025-05-03#Game_development::Scene_layout|Lighting test]]
 ```
 
 A different assistant can pick up the open question and follow the link to distinguish the suggestion from the result you observed.
@@ -113,8 +113,8 @@ Here is a simplified Garden::Irrigation note. Each milestone captures only the r
 Water seedlings by hand for now.
 
 ## Milestones
-- 2025-05-02 Checked soil moisture. [[L4_Timeline/Assistant A/Assistant A-001#2025-05-02#Garden::Irrigation|Inspection]]
-- 2025-05-04 Bought a watering can. [[L4_Timeline/Assistant A/Assistant A-001#2025-05-04#Life::Cycling|Purchase]]
+- 2025-05-02 Checked soil moisture. [[L4_Timeline/Assistant_A/Assistant_A-001#2025-05-02#Garden::Irrigation|Inspection]]
+- 2025-05-04 Bought a watering can. [[L4_Timeline/Assistant_A/Assistant_A-001#2025-05-04#Life::Cycling|Purchase]]
 ```
 
 The second link selects a volume, date and category heading. The text after the pipe is its display label. The target entry reads:
@@ -154,7 +154,7 @@ Check the destination. Preserve existing settings and report incomplete or older
 |---|---|
 | Memory language (language) | Any language with a BCP 47 tag such as zh-Hans, en or ja. |
 | Time zone (timezone) | An IANA name such as Asia/Shanghai. Apply the offset for the event date. |
-| Timeline name | Propose a name on first use. If the user skips naming, pick a stable, unique, filesystem-safe name, report it and reuse it. |
+| Timeline name | Replace whitespace with underscores in new names. If the user skips naming, pick a stable, unique, filesystem-safe name, report it and reuse it. |
 | Domain default (default_detail) | off, brief, standard (suggested), detailed |
 | Domain overrides (domain_detail) | Same choices per approved name. Leave empty by default. |
 | Miscellaneous (misc_detail) | Same choices. Suggest off. |
@@ -179,7 +179,7 @@ Each note applies only to the adjacent claim. Keep the original attribution when
 
 ## Reading and recording
 
-Use the [daily guide](AI_GUIDE.md) to narrow by date, topic or assistant. No full scans by default. Each assistant follows the [recording rules](MEMORY_RULES.md) for accessible conversations. Skip empty date headings. Consult coverage to distinguish no activity, activity without qualifying entries, missing sources and unchecked dates.
+Use the [daily guide](AI_GUIDE.md) to narrow by date, topic or assistant. No full scans by default. Each assistant follows the [recording rules](MEMORY_RULES.md) for accessible conversations. Skip empty date headings. Missing entries alone do not establish inactivity.
 
 In Obsidian, `#2025-05-04#Life::Cycling` selects a nested heading. Use `::` only in heading chains within a date. Formal names use underscores for spaces and retain hyphens, e.g. `Game_development::Real-time_rendering`. Follow [naming rules](MEMORY_RULES.md#分类名). Without Obsidian, extract just that section locally. Whole-file readers should use smaller volumes or request an excerpt before loading history.
 
